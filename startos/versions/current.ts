@@ -1,18 +1,18 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '6.4.34:2',
+  version: '6.5.0:0',
   releaseNotes: {
     en_US:
-      "Chama's wallet now answers only Chama's own page: requests to it from other websites are refused.",
+      'New trades move to the updated federations while older trades remain claimable, closed federations clearly show the date they closed, the currency picker describes each currency, and wallet, bridge, and settlement checks are tightened.',
     es_ES:
-      'El monedero de Chama ahora responde solo a la propia página de Chama: se rechazan las solicitudes que le llegan desde otros sitios web.',
+      'Las nuevas operaciones pasan a las federaciones actualizadas mientras las anteriores siguen siendo reclamables, las federaciones cerradas muestran claramente la fecha de cierre, el selector de divisas describe cada moneda y se refuerzan las comprobaciones del monedero, del puente y de liquidación.',
     de_DE:
-      'Die Wallet von Chama antwortet jetzt nur noch der eigenen Seite von Chama: Anfragen von anderen Websites werden abgelehnt.',
+      'Neue Trades wechseln zu den aktualisierten Föderationen, während ältere Trades weiter abrufbar bleiben, geschlossene Föderationen ihr Abschlussdatum klar anzeigen, die Währungsauswahl jede Währung beschreibt und Prüfungen für Wallet, Bridge und Abwicklung verschärft wurden.',
     pl_PL:
-      'Portfel Chama odpowiada teraz tylko własnej stronie Chama: żądania z innych stron internetowych są odrzucane.',
+      'Nowe transakcje przechodzą na zaktualizowane federacje, podczas gdy starsze nadal można odebrać, zamknięte federacje wyraźnie pokazują datę zamknięcia, wybór waluty opisuje każdą walutę, a kontrole portfela, mostu i rozliczeń zostały zaostrzone.',
     fr_FR:
-      "Le portefeuille de Chama ne répond désormais qu'à la page de Chama elle-même : les requêtes provenant d'autres sites web sont refusées.",
+      'Les nouveaux échanges utilisent les fédérations mises à jour tandis que les anciens restent récupérables, les fédérations fermées affichent clairement leur date de fermeture, le sélecteur de devises décrit chaque monnaie et les vérifications du portefeuille, du pont et du règlement sont renforcées.',
   },
   migrations: {
     up: async ({ effects }) => {},
